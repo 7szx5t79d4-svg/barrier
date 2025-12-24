@@ -1,0 +1,18 @@
+Filetype: Flipper SubGhz Last Setting File
+Version: 3
+Frequency: 433075000
+Preset: 1
+FeedbackLevel: 1
+FATrigger: -89.000000
+ProtocolNames: false
+Hopping: true
+IgnoreFilter: 0
+Filter: 2
+RSSI: -90.000000
+DelOldSignals: false
+GpsBaudrate: 0
+RemoveDuplicates: false
+Repeater: 0
+Sound: false
+Autosave: false
+HoppingThreshold: -90.000000

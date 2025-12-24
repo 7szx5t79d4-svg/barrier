@@ -1,0 +1,15 @@
+# Примеры UID для PAC/Stanley (125 kHz)
+# Формат: 8 hex цифр (32 бит)
+# Используйте для fuzzing PAC/Stanley систем
+
+00000000
+F0000000
+FE000000
+CAFE0000
+00CAFE00
+0000CAFE
+000000CA
+12345678
+ABCDEF01
+FEDCBA98
+
